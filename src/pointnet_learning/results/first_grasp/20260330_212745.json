@@ -1,0 +1,25 @@
+{
+  "task_name": "first_grasp",
+  "success": false,
+  "duration": 14.525875,
+  "start_time": "2026-03-30T21:27:31.456607",
+  "end_time": "2026-03-30T21:27:45.982482",
+  "stage_results": [
+    {
+      "name": "gazebo_manager",
+      "success": true,
+      "duration": 9.497561693191528,
+      "timestamp": "2026-03-30T21:27:40.954413"
+    },
+    {
+      "name": "pointcloud_generator",
+      "success": false,
+      "duration": 5.027838230133057,
+      "timestamp": "2026-03-30T21:27:45.982395"
+    }
+  ],
+  "data": {},
+  "errors": [],
+  "metadata": {},
+  "success_rate": 50.0
+}

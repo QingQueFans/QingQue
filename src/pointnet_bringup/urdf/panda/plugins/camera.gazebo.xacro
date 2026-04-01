@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" xmlns:gazebo="http://gazebosim.org/schema/gazebo">
+
+  <!-- Gazebo 相机插件 -->
+  <gazebo reference="camera_optical_link">
+    <sensor type="depth" name="camera_sensor">
+      <always_on>true</always_on>
+      <update_rate>10</update_rate>
+      <camera>
+        <horizontal_fov>1.047</horizontal_fov>
+        <image>
+          <width>640</width>
+          <height>480</height>
+        </image>
+        <clip>
+          <near>0.05</near>
+          <far>3.0</far>
+        </clip>
+      </camera>
+      <plugin name="camera_controller" filename="libgazebo_ros_camera.so">
+        <frame_name>camera_optical_link</frame_name>
+        <pointCloudTopicName>/camera/points</pointCloudTopicName>
+      </plugin>
+    </sensor>
+  </gazebo>
+
+</robot>

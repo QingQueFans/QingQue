@@ -1,0 +1,56 @@
+{
+  "task_name": "first_grasp",
+  "success": false,
+  "duration": 18.811994,
+  "start_time": "2026-03-30T10:05:01.786512",
+  "end_time": "2026-03-30T10:05:20.598506",
+  "stage_results": [
+    {
+      "name": "gazebo_manager",
+      "success": true,
+      "duration": 7.053353548049927,
+      "timestamp": "2026-03-30T10:05:08.840103"
+    },
+    {
+      "name": "pointcloud_generator",
+      "success": true,
+      "duration": 0.7758359909057617,
+      "timestamp": "2026-03-30T10:05:09.616071"
+    },
+    {
+      "name": "pointcloud_segmenter",
+      "success": true,
+      "duration": 0.593562126159668,
+      "timestamp": "2026-03-30T10:05:10.209766"
+    },
+    {
+      "name": "pointcloud_classifier",
+      "success": true,
+      "duration": 0.2566390037536621,
+      "timestamp": "2026-03-30T10:05:10.466626"
+    },
+    {
+      "name": "grasp_generator",
+      "success": true,
+      "duration": 0.0011684894561767578,
+      "timestamp": "2026-03-30T10:05:10.467926"
+    },
+    {
+      "name": "coordinate_transformer",
+      "success": true,
+      "duration": 0.037008047103881836,
+      "timestamp": "2026-03-30T10:05:10.505066"
+    },
+    {
+      "name": "moveit_executor",
+      "success": false,
+      "duration": 10.093080997467041,
+      "timestamp": "2026-03-30T10:05:20.598333",
+      "error": "MoveGroup Action 服务器未响应"
+    }
+  ],
+  "data": {},
+  "errors": [],
+  "metadata": {},
+  "success_rate": 85.71428571428571
+}

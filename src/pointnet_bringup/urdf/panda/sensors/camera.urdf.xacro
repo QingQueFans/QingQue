@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- 相机参数 -->
+  <xacro:property name="camera_x" value="0.05" />
+  <xacro:property name="camera_y" value="0.0" />
+  <xacro:property name="camera_z" value="0.02" />
+  <xacro:property name="camera_roll" value="0.0" />
+  <xacro:property name="camera_pitch" value="0.0" />
+  <xacro:property name="camera_yaw" value="0.0" />
+
+  <!-- 相机链接 -->
+  <link name="camera_link">
+    <visual>
+      <geometry>
+        <box size="0.03 0.03 0.02"/>
+      </geometry>
+      <material name="camera_blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <!-- 相机光学链接（Z 轴向前） -->
+  <link name="camera_optical_link">
+    <visual>
+      <geometry>
+        <box size="0.02 0.02 0.01"/>
+      </geometry>
+      <material name="camera_red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <!-- 固定关节：camera_link -> camera_optical_link（旋转到光学坐标系） -->
+  <joint name="camera_optical_joint" type="fixed">
+    <parent link="camera_link"/>
+    <child link="camera_optical_link"/>
+    <origin xyz="0 0 0" rpy="-1.5708 0 -1.5708"/>
+  </joint>
+
+  <!-- 把相机装在 Panda 末端 -->
+  <joint name="camera_joint" type="fixed">
+    <parent link="panda_hand"/>
+    <child link="camera_link"/>
+    <origin xyz="${camera_x} ${camera_y} ${camera_z}" rpy="${camera_roll} ${camera_pitch} ${camera_yaw}"/>
+  </joint>
+
+</robot>

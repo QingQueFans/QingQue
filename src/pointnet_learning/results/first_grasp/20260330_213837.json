@@ -1,0 +1,55 @@
+{
+  "task_name": "first_grasp",
+  "success": false,
+  "duration": 18.459607,
+  "start_time": "2026-03-30T21:38:18.922027",
+  "end_time": "2026-03-30T21:38:37.381634",
+  "stage_results": [
+    {
+      "name": "gazebo_manager",
+      "success": true,
+      "duration": 7.057512283325195,
+      "timestamp": "2026-03-30T21:38:25.979901"
+    },
+    {
+      "name": "pointcloud_generator",
+      "success": true,
+      "duration": 0.8943934440612793,
+      "timestamp": "2026-03-30T21:38:26.874460"
+    },
+    {
+      "name": "pointcloud_segmenter",
+      "success": true,
+      "duration": 0.16744446754455566,
+      "timestamp": "2026-03-30T21:38:27.042051"
+    },
+    {
+      "name": "pointcloud_classifier",
+      "success": true,
+      "duration": 0.08700990676879883,
+      "timestamp": "2026-03-30T21:38:27.129156"
+    },
+    {
+      "name": "grasp_generator",
+      "success": true,
+      "duration": 0.0003921985626220703,
+      "timestamp": "2026-03-30T21:38:27.129617"
+    },
+    {
+      "name": "coordinate_transformer",
+      "success": true,
+      "duration": 0.02335214614868164,
+      "timestamp": "2026-03-30T21:38:27.153026"
+    },
+    {
+      "name": "moveit_executor",
+      "success": false,
+      "duration": 10.228349208831787,
+      "timestamp": "2026-03-30T21:38:37.381508"
+    }
+  ],
+  "data": {},
+  "errors": [],
+  "metadata": {},
+  "success_rate": 85.71428571428571
+}
